@@ -18,5 +18,4 @@
 10. Install linters
 
 To Do:
-* setup Chai
 * setup logger
