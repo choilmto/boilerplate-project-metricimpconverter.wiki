@@ -16,3 +16,7 @@
 8. Setup Dockerfile
 9. Setup Heroku.yml manifest
 10. Install linters
+
+To Do:
+* setup Chai
+* setup logger
