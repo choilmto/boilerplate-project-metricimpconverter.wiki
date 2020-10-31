@@ -11,3 +11,4 @@
 4. Only allow rebase merging
 5. Restrict pushing onto `gomix` and `master` using `git config branch.[default branch].pushRemote no_push`
 6. Setup Heroku app and automated deployment
+7. Setup GitHub Action
