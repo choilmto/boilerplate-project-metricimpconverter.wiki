@@ -19,4 +19,3 @@
 
 To Do:
 * setup logger
-* setup dotenv
