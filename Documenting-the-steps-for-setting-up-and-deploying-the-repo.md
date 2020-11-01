@@ -17,6 +17,7 @@
 9. Setup Heroku.yml manifest
 10. Install linters
 11. Setup logger
+12. Setup Prettier
 
 To Do:
-* setup Prettier
+* setup VSCode debugger
